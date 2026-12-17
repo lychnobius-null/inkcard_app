@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tpl_image_flat_name">フラットポスター</string>
+    <string name="tpl_image_flat_body">{{input}}\n\nスタイルの条件: ベタ塗りのフラットイラスト、高コントラスト、太く濃い輪郭線、シンプルな形。黒・白・赤・黄・青・緑の 6 色だけを使う。グラデーション、陰影、質感、写真のような細部、小さな文字は入れない。縦長の構図で、主題を中央に大きく配置する。</string>
+
+    <string name="tpl_html_layout_name">情報カード</string>
+    <string name="tpl_html_layout_body">次の内容を、{{width}}×{{height}} px の 6 色電子ペーパー用の 1 ページにレイアウトしてください。\n\n内容:\n{{input}}\n\n条件:\n1. 完全な HTML 文書を 1 つだけ、1 つの ```html コードブロックで出力し、それ以外は出力しない。\n2. インライン CSS のみを使う。JavaScript、外部リソース、画像、Web フォント、グラデーション、影、透明度は使わない。\n3. 使える色は {{palette}} のみ。白地に黒文字を基本とし、赤・黄・青・緑は強調に使う。\n4. 本文は 18px 以上、見出しは太く大きく。細い線ではなく実線とベタ塗りのブロックを使う。\n5. すべての内容をスクロールなしで {{width}}×{{height}} px に収め、周囲に約 16px の余白を取る。\n6. 内容に指定がない限り、言語タグ {{lang}} の言語で書く。\n現在時刻: {{now}}</string>
+
+    <string name="tpl_html_schedule_name">今日の予定</string>
+    <string name="tpl_html_schedule_body">次のメモを、{{width}}×{{height}} px の 6 色電子ペーパー用の見やすい予定表にまとめてください。\n\nメモ:\n{{input}}\n\n条件:\n1. 完全な HTML 文書を 1 つだけ、1 つの ```html コードブロックで出力し、それ以外は出力しない。\n2. 上部に日付を大きな見出しで表示し、その下に時刻順の一覧を置く。各項目は左に太字の時刻、右に予定。次の予定を赤または黄のブロックで強調する。\n3. インライン CSS のみを使う。JavaScript、外部リソース、画像、Web フォント、グラデーション、影、透明度は使わない。\n4. 使える色は {{palette}} のみ。\n5. 本文は 18px 以上。すべての内容を {{width}}×{{height}} px に収め、必要なら項目をまとめるか短くする。\n6. 言語タグ {{lang}} の言語で書く。\n現在時刻: {{now}}</string>
+
+    <string name="tpl_html_image_summary_name">画像要約</string>
+    <string name="tpl_html_image_summary_body">添付された参考画像の要点をまとめ、{{width}}×{{height}} px の 6 色電子ペーパー用の見やすい 1 ページにレイアウトしてください。\n\n追加の指示（任意）:\n{{input}}\n\n条件:\n1. 完全な HTML 文書を 1 つだけ、1 つの ```html コードブロックで出力し、それ以外は出力しない。\n2. 画像からタイトル、要点、重要な数値・日時・タスクなどを抽出し、見出しと箇条書きや強調ブロックで簡潔に整理する。追加の指示がある場合はそれに従う。\n3. インライン CSS のみを使う。JavaScript、外部リソース、画像、Web フォント、グラデーション、影、透明度は使わない。\n4. 使える色は {{palette}} のみ。白地に黒文字を基本とし、赤・黄・青・緑は強調に使う。\n5. 本文は 18px 以上、見出しは太く大きく。細い線ではなく実線とベタ塗りのブロックを使う。\n6. すべての内容をスクロールなしで {{width}}×{{height}} px に収め、周囲に約 16px の余白を取る。\n7. 画像や指示で別言語が指定されない限り、言語タグ {{lang}} の言語で書く。\n現在時刻: {{now}}</string>
+</resources>

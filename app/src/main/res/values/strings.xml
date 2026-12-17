@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">InkCard</string>
+
+    <!-- Notification channels -->
+    <string name="channel_progress">Task progress</string>
+    <string name="channel_result">Task results</string>
+
+    <!-- Tasks -->
+    <string name="task_upload">Upload to card</string>
+    <string name="task_image">AI image</string>
+    <string name="task_html">AI layout</string>
+    <string name="task_preparing">Preparing…</string>
+    <plurals name="task_queued">
+        <item quantity="one">%d queued</item>
+        <item quantity="other">%d queued</item>
+    </plurals>
+    <string name="step_generating">Generating…</string>
+    <string name="step_generating_chars">Generating… %d characters</string>
+    <string name="step_rendering">Rendering…</string>
+    <string name="step_connecting">Connecting to card…</string>
+    <string name="step_sending">Sending %d%%</string>
+    <string name="step_refreshing">Card is refreshing…</string>
+    <string name="step_short_generating">AI</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_upload">Upload</string>
+    <string name="action_reupload">Upload again</string>
+    <string name="action_view">View</string>
+    <string name="result_uploaded">Shown on the card.</string>
+    <string name="result_generated">Generated. Tap to preview.</string>
+    <string name="result_overflow">Content is still %d px too tall and was cut off.</string>
+    <string name="result_failed">%s failed</string>
+    <string name="overflow_retry">Your previous answer overflowed the page by %1$d px. Shorten or tighten the content so that everything fits within %2$d px of height. Output the complete HTML again.</string>
+
+    <!-- Errors -->
+    <string name="err_card_timeout">The card did not respond. Move closer and make sure it is awake.</string>
+    <string name="err_card_busy">The card is busy. Try again in a moment.</string>
+    <string name="err_card_refresh">The card reported a refresh error (status %d).</string>
+    <string name="err_card_unsupported">This card model is not supported yet.</string>
+    <string name="err_card_battery">Card battery is too low (%d%%).</string>
+    <string name="err_card_disconnected">The card disconnected.</string>
+    <string name="err_card_mismatch">The card resolution changed to %1$d × %2$d. Crop the image again.</string>
+    <string name="err_pairing">Pairing failed: %s</string>
+    <string name="err_permission">A required permission was denied.</string>
+    <string name="err_no_card">Add a card first.</string>
+    <string name="err_not_configured">Set up the API endpoint in Settings first.</string>
+    <string name="err_local_network">No permission to access the local network (%s).</string>
+    <string name="err_no_html">The reply contained no HTML.</string>
+    <string name="err_truncated">The reply was cut off. Increase \"Max output tokens\" in Settings.</string>
+    <string name="err_render_timeout">Rendering timed out.</string>
+    <string name="err_api">Server error %1$d: %2$s</string>
+    <string name="err_llm_timeout">The server took too long to respond.</string>
+    <string name="err_cleartext">Plain HTTP is only allowed to local network addresses (%s).</string>
+    <string name="err_too_large">The response is too large.</string>
+    <string name="err_endpoint">The endpoint URL is not supported.</string>
+    <string name="err_network">Network error: %s</string>
+</resources>

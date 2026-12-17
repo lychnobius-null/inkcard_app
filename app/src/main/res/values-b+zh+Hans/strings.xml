@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_progress">任务进度</string>
+    <string name="channel_result">任务结果</string>
+
+    <string name="task_upload">上传到卡片</string>
+    <string name="task_image">AI 生成图片</string>
+    <string name="task_html">AI 排版</string>
+    <string name="task_preparing">正在准备…</string>
+    <plurals name="task_queued">
+        <item quantity="other">%d 个排队中</item>
+    </plurals>
+    <string name="step_generating">正在生成…</string>
+    <string name="step_generating_chars">正在生成… 已接收 %d 字</string>
+    <string name="step_rendering">正在渲染…</string>
+    <string name="step_connecting">正在连接卡片…</string>
+    <string name="step_sending">正在发送 %d%%</string>
+    <string name="step_refreshing">卡片正在刷新…</string>
+    <string name="step_short_generating">AI</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_upload">上传</string>
+    <string name="action_reupload">重新上传</string>
+    <string name="action_view">查看</string>
+    <string name="result_uploaded">已显示到卡片。</string>
+    <string name="result_generated">生成完成，点击预览。</string>
+    <string name="result_overflow">内容仍超出 %d px，已被裁掉。</string>
+    <string name="result_failed">%s失败</string>
+    <string name="overflow_retry">上一次输出的内容超出页面 %1$d px。请精简或压缩内容，使全部内容在 %2$d px 高度内放下，并重新输出完整的 HTML。</string>
+
+    <string name="err_card_timeout">卡片没有响应。请靠近卡片并确认它已唤醒。</string>
+    <string name="err_card_busy">卡片正忙，请稍后再试。</string>
+    <string name="err_card_refresh">卡片报告刷新错误（状态 %d）。</string>
+    <string name="err_card_unsupported">暂不支持此型号的卡片。</string>
+    <string name="err_card_battery">卡片电量过低（%d%%）。</string>
+    <string name="err_card_disconnected">卡片已断开连接。</string>
+    <string name="err_card_mismatch">卡片分辨率已变为 %1$d × %2$d，请重新裁切。</string>
+    <string name="err_pairing">配对失败：%s</string>
+    <string name="err_permission">缺少必要的权限。</string>
+    <string name="err_no_card">请先添加卡片。</string>
+    <string name="err_not_configured">请先在设置中配置 API 端点。</string>
+    <string name="err_local_network">没有访问局域网的权限（%s）。</string>
+    <string name="err_no_html">回复中没有 HTML。</string>
+    <string name="err_truncated">回复被截断。请在设置中增大“最大输出 token 数”。</string>
+    <string name="err_render_timeout">渲染超时。</string>
+    <string name="err_api">服务器错误 %1$d：%2$s</string>
+    <string name="err_llm_timeout">服务器响应超时。</string>
+    <string name="err_cleartext">明文 HTTP 只允许发往局域网地址（%s）。</string>
+    <string name="err_too_large">响应内容过大。</string>
+    <string name="err_endpoint">不支持该端点地址。</string>
+    <string name="err_network">网络错误：%s</string>
+</resources>

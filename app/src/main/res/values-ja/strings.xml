@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_progress">タスクの進行状況</string>
+    <string name="channel_result">タスクの結果</string>
+
+    <string name="task_upload">カードに転送</string>
+    <string name="task_image">AI 画像生成</string>
+    <string name="task_html">AI レイアウト</string>
+    <string name="task_preparing">準備中…</string>
+    <plurals name="task_queued">
+        <item quantity="other">%d 件待機中</item>
+    </plurals>
+    <string name="step_generating">生成中…</string>
+    <string name="step_generating_chars">生成中… %d 文字受信</string>
+    <string name="step_rendering">レンダリング中…</string>
+    <string name="step_connecting">カードに接続中…</string>
+    <string name="step_sending">送信中 %d%%</string>
+    <string name="step_refreshing">カードを更新中…</string>
+    <string name="step_short_generating">AI</string>
+    <string name="action_cancel">キャンセル</string>
+    <string name="action_upload">転送</string>
+    <string name="action_reupload">再転送</string>
+    <string name="action_view">表示</string>
+    <string name="result_uploaded">カードに表示しました。</string>
+    <string name="result_generated">生成が完了しました。タップしてプレビュー。</string>
+    <string name="result_overflow">内容がまだ %d px はみ出しており、切り取られました。</string>
+    <string name="result_failed">%sに失敗しました</string>
+    <string name="overflow_retry">前回の出力はページから %1$d px はみ出しました。内容を簡潔にまとめ、高さ %2$d px 以内にすべて収まるようにして、完全な HTML をもう一度出力してください。</string>
+
+    <string name="err_card_timeout">カードが応答しません。カードに近づき、スリープしていないか確認してください。</string>
+    <string name="err_card_busy">カードが処理中です。しばらくしてから再試行してください。</string>
+    <string name="err_card_refresh">カードが更新エラーを報告しました（ステータス %d）。</string>
+    <string name="err_card_unsupported">このカードの機種にはまだ対応していません。</string>
+    <string name="err_card_battery">カードの電池残量が不足しています（%d%%）。</string>
+    <string name="err_card_disconnected">カードとの接続が切れました。</string>
+    <string name="err_card_mismatch">カードの解像度が %1$d × %2$d に変わりました。もう一度切り抜いてください。</string>
+    <string name="err_pairing">ペアリングに失敗しました: %s</string>
+    <string name="err_permission">必要な権限が許可されていません。</string>
+    <string name="err_no_card">先にカードを追加してください。</string>
+    <string name="err_not_configured">先に設定で API エンドポイントを設定してください。</string>
+    <string name="err_local_network">ローカルネットワークへのアクセス権限がありません（%s）。</string>
+    <string name="err_no_html">応答に HTML が含まれていません。</string>
+    <string name="err_truncated">応答が途中で切れました。設定で「最大出力トークン数」を増やしてください。</string>
+    <string name="err_render_timeout">レンダリングがタイムアウトしました。</string>
+    <string name="err_api">サーバーエラー %1$d: %2$s</string>
+    <string name="err_llm_timeout">サーバーの応答がタイムアウトしました。</string>
+    <string name="err_cleartext">平文の HTTP はローカルネットワークのアドレスにのみ送信できます（%s）。</string>
+    <string name="err_too_large">応答が大きすぎます。</string>
+    <string name="err_endpoint">このエンドポイント URL には対応していません。</string>
+    <string name="err_network">ネットワークエラー: %s</string>
+</resources>

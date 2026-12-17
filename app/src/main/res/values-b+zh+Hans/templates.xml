@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tpl_image_flat_name">平涂海报</string>
+    <string name="tpl_image_flat_body">{{input}}\n\n风格要求：平涂色块的扁平插画，高对比度，粗的深色轮廓，造型简洁。只使用黑、白、红、黄、蓝、绿六种颜色。不要渐变、阴影、纹理和照片级细节，不要小字。竖版构图，主体居中并占据画面大部分。</string>
+
+    <string name="tpl_html_layout_name">信息卡片</string>
+    <string name="tpl_html_layout_body">请把下面的内容排版成一页，用于 {{width}}×{{height}} px 的六色墨水屏。\n\n内容：\n{{input}}\n\n要求：\n1. 只输出一个完整的 HTML 文件，放在一个 ```html 代码块中，不要输出其他内容。\n2. 只用内联 CSS。不用 JavaScript、外部资源、图片、网络字体、渐变、阴影和透明度。\n3. 只使用这些颜色：{{palette}}。以白底黑字为主，红、黄、蓝、绿用于强调。\n4. 正文字号不小于 18px，标题加粗加大。使用实线和色块，不要细线。\n5. 全部内容必须在 {{width}}×{{height}} px 内放下，不能滚动，四周留约 16px 边距。\n6. 除非内容另有要求，文字使用语言标签 {{lang}} 对应的语言。\n当前时间：{{now}}</string>
+
+    <string name="tpl_html_schedule_name">今日日程</string>
+    <string name="tpl_html_schedule_body">请把下面的记录整理成清晰的日程页，用于 {{width}}×{{height}} px 的六色墨水屏。\n\n记录：\n{{input}}\n\n要求：\n1. 只输出一个完整的 HTML 文件，放在一个 ```html 代码块中，不要输出其他内容。\n2. 顶部用大标题显示日期，下面按时间顺序列出日程。每项左侧为加粗的时间，右侧为事项；用红色或黄色色块突出下一项日程。\n3. 只用内联 CSS。不用 JavaScript、外部资源、图片、网络字体、渐变、阴影和透明度。\n4. 只使用这些颜色：{{palette}}。\n5. 正文字号不小于 18px。全部内容必须在 {{width}}×{{height}} px 内放下，必要时合并或缩短条目。\n6. 文字使用语言标签 {{lang}} 对应的语言。\n当前时间：{{now}}</string>
+
+    <string name="tpl_html_image_summary_name">图片总结</string>
+    <string name="tpl_html_image_summary_body">请提炼并总结所附参考图片中的关键信息，排版成一页清晰易读的卡片，用于 {{width}}×{{height}} px 的六色墨水屏。\n\n补充要求（可选）：\n{{input}}\n\n要求：\n1. 只输出一个完整的 HTML 文件，放在一个 ```html 代码块中，不要输出其他内容。\n2. 从图片中提取主题标题、核心要点、关键数据、时间或待办事项，按清晰层级整理（大标题 + 要点列表、键值条目或重点色块）。如提供了补充要求请一并遵循。\n3. 只用内联 CSS。不用 JavaScript、外部资源、图片、网络字体、渐变、阴影和透明度。\n4. 只使用这些颜色：{{palette}}。以白底黑字为主，红、黄、蓝、绿用于强调。\n5. 正文字号不小于 18px，标题加粗加大。使用实线和色块，不要细线。\n6. 全部内容必须在 {{width}}×{{height}} px 内放下，不能滚动，四周留约 16px 边距。\n7. 除非图片内容或补充要求另有说明，文字使用语言标签 {{lang}} 对应的语言。\n当前时间：{{now}}</string>
+</resources>

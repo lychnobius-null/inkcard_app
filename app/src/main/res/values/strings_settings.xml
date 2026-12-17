@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Settings -->
+    <string name="settings_ai">AI</string>
+    <string name="settings_not_set">Not set up</string>
+    <string name="settings_image_api">Image generation API</string>
+    <string name="settings_chat_api">Chat API (for layouts)</string>
+    <string name="settings_image_templates">Image prompt templates</string>
+    <string name="settings_html_templates">Layout prompt templates</string>
+    <string name="settings_upload">Upload</string>
+    <string name="settings_rotate_on_upload">Rotate 180° on upload</string>
+    <string name="settings_rotate_on_upload_hint">Silently rotate images 180° when sending to the card. Editing and previews are unaffected.</string>
+    <string name="settings_auto_upload">Upload AI results automatically</string>
+    <string name="settings_auto_upload_hint">Default for new tasks. Skips the preview step.</string>
+    <string name="settings_auto_optimize">Auto-optimize images</string>
+    <string name="settings_auto_optimize_hint">Automatically pick palette, dithering and tone for new, shared and AI images.</string>
+    <string name="settings_default_dither">Default dithering</string>
+    <string name="settings_default_palette">Default display palette</string>
+    <string name="settings_default_color_match">Default color matching</string>
+    <string name="settings_history">History</string>
+    <string name="settings_max_items">Keep at most</string>
+    <string name="settings_max_mb">Storage limit</string>
+    <string name="settings_mb">%d MB</string>
+    <string name="settings_clear_history">Clear history</string>
+    <string name="settings_clear_history_hint">Pinned items are kept.</string>
+    <string name="settings_clear_history_body">All unpinned history items and their files are deleted.</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme">Theme</string>
+    <string name="theme_system">Follow system</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_dynamic_color">Dynamic color</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_more">More</string>
+    <string name="settings_advanced">Advanced settings</string>
+    <string name="settings_advanced_hint">Bluetooth filter, runtime logs</string>
+    <string name="settings_about">About</string>
+    <string name="settings_github">GitHub repository</string>
+    <string name="settings_version">Version %s</string>
+
+    <!-- Endpoint -->
+    <string name="endpoint_default_name">Default</string>
+    <string name="endpoint_summary_multi">%1$s · %2$d configs</string>
+    <string name="endpoint_new">New configuration</string>
+    <string name="endpoint_presets">Quick fill provider</string>
+    <string name="endpoint_name">Configuration name</string>
+    <string name="endpoint_list_empty">No configurations yet. Tap + to add one.</string>
+    <string name="endpoint_delete_confirm">Delete \"%s\"?</string>
+    <string name="endpoint_url">Endpoint URL</string>
+    <string name="endpoint_url_hint">The protocol is chosen from the path ending.</string>
+    <string name="endpoint_kind_openai_chat">OpenAI-compatible chat completions</string>
+    <string name="endpoint_kind_anthropic">Anthropic-compatible messages</string>
+    <string name="endpoint_kind_openai_images">OpenAI-compatible image generation</string>
+    <string name="endpoint_model">Model</string>
+    <string name="endpoint_key">API key</string>
+    <string name="endpoint_key_stored">A key is saved. Type to replace it.</string>
+    <string name="endpoint_key_none">Optional for local servers</string>
+    <string name="endpoint_key_remove">Remove saved key</string>
+    <string name="endpoint_supports_image">Support image upload</string>
+    <string name="endpoint_supports_image_hint">Allow attaching one image when creating an AI layout.</string>
+    <string name="endpoint_enable_thinking">Enable thinking</string>
+    <string name="endpoint_enable_thinking_hint">Allow reasoning models to think before answering.</string>
+    <string name="endpoint_reasoning_effort">Reasoning level</string>
+    <string name="endpoint_reasoning_effort_custom">Reasoning level (preset or custom)</string>
+    <string name="endpoint_reasoning_effort_hint">Pick a preset or enter a custom value (e.g. minimal, xhigh, or a token budget for Anthropic).</string>
+    <string name="reasoning_low">Low</string>
+    <string name="reasoning_medium">Medium</string>
+    <string name="reasoning_high">High</string>
+    <string name="reasoning_max">Max</string>
+    <string name="endpoint_max_tokens">Max output tokens (optional)</string>
+    <string name="endpoint_bearer">Send key as Bearer token</string>
+    <string name="endpoint_bearer_hint">For Anthropic-compatible proxies that expect \"Authorization: Bearer\" instead of \"x-api-key\".</string>
+    <string name="endpoint_size">Image size (optional)</string>
+    <string name="endpoint_size_hint">For example 1024x1536. Leave empty to use the server default.</string>
+    <string name="endpoint_timeout">Timeout (seconds)</string>
+    <string name="endpoint_test">Test connection</string>
+    <string name="endpoint_test_chat_ok">Connected. Reply: %s</string>
+    <string name="endpoint_test_image_ok">Connected. The key was accepted.</string>
+    <string name="endpoint_test_image_reachable">The server is reachable. The key could not be checked without generating an image.</string>
+
+    <!-- Templates -->
+    <string name="template_new">New template</string>
+    <string name="template_edit">Edit template</string>
+    <string name="template_builtin">Built-in</string>
+    <string name="template_builtin_modified">Built-in, modified</string>
+    <string name="template_restore">Restore</string>
+    <string name="template_name">Name</string>
+    <string name="template_body">Prompt</string>
+    <string name="template_vars">Variables: {{input}} your text, {{width}} and {{height}} screen size in pixels, {{palette}} card colors, {{lang}} app language, {{now}} current date and time.</string>
+    <string name="template_restore_confirm">Restore the default text of this template?</string>
+    <string name="template_delete_confirm">Delete this template?</string>
+
+    <!-- Advanced settings -->
+    <string name="advanced_ble_section">Bluetooth discovery</string>
+    <string name="advanced_ble_disable_filter">Show all Bluetooth devices</string>
+    <string name="advanced_ble_disable_filter_hint">Disable device name filtering when searching for cards.</string>
+    <string name="advanced_ble_filter_pattern">Custom filter regex</string>
+    <string name="advanced_ble_filter_hint">Leave empty to use the built-in device name pattern.</string>
+    <string name="advanced_ble_filter_invalid">Invalid regular expression</string>
+    <string name="advanced_ble_filter_reset">Restore default regex</string>
+    <string name="advanced_ble_filter_uuid">Custom service UUID</string>
+    <string name="advanced_ble_filter_uuid_hint">Supports 16-bit (e.g. dd0a) or full 128-bit UUID. Leave empty to use default.</string>
+    <string name="advanced_ble_filter_uuid_invalid">Invalid UUID format</string>
+    <string name="advanced_ble_filter_uuid_reset">Restore default UUID</string>
+    <string name="advanced_logs_section">Runtime logs</string>
+    <string name="advanced_logs_hint">Since this app launch (%d lines)</string>
+    <string name="advanced_logs_hint_limited">Since this app launch (latest %1$d of %2$d lines)</string>
+    <string name="advanced_logs_refresh">Refresh logs</string>
+    <string name="advanced_logs_copy">Copy</string>
+    <string name="advanced_logs_copied">Displayed logs copied.</string>
+    <string name="advanced_logs_export">Export</string>
+    <string name="advanced_logs_empty">No logs recorded yet.</string>
+    <string name="advanced_logs_exported">Logs exported.</string>
+    <string name="advanced_logs_export_failed">Could not export logs.</string>
+</resources>

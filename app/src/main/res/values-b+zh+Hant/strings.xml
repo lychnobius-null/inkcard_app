@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_progress">任務進度</string>
+    <string name="channel_result">任務結果</string>
+
+    <string name="task_upload">上傳到卡片</string>
+    <string name="task_image">AI 生成圖片</string>
+    <string name="task_html">AI 排版</string>
+    <string name="task_preparing">正在準備…</string>
+    <plurals name="task_queued">
+        <item quantity="other">%d 個排隊中</item>
+    </plurals>
+    <string name="step_generating">正在生成…</string>
+    <string name="step_generating_chars">正在生成… 已接收 %d 字</string>
+    <string name="step_rendering">正在轉譯…</string>
+    <string name="step_connecting">正在連線卡片…</string>
+    <string name="step_sending">正在傳送 %d%%</string>
+    <string name="step_refreshing">卡片正在重新整理…</string>
+    <string name="step_short_generating">AI</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_upload">上傳</string>
+    <string name="action_reupload">重新上傳</string>
+    <string name="action_view">查看</string>
+    <string name="result_uploaded">已顯示到卡片。</string>
+    <string name="result_generated">生成完成，點一下預覽。</string>
+    <string name="result_overflow">內容仍超出 %d px，已被裁掉。</string>
+    <string name="result_failed">%s失敗</string>
+    <string name="overflow_retry">上一次輸出的內容超出頁面 %1$d px。請精簡或壓縮內容，使全部內容在 %2$d px 高度內放下，並重新輸出完整的 HTML。</string>
+
+    <string name="err_card_timeout">卡片沒有回應。請靠近卡片並確認它已喚醒。</string>
+    <string name="err_card_busy">卡片忙碌中，請稍後再試。</string>
+    <string name="err_card_refresh">卡片回報重新整理錯誤（狀態 %d）。</string>
+    <string name="err_card_unsupported">尚不支援此型號的卡片。</string>
+    <string name="err_card_battery">卡片電量過低（%d%%）。</string>
+    <string name="err_card_disconnected">卡片已中斷連線。</string>
+    <string name="err_card_mismatch">卡片解析度已變為 %1$d × %2$d，請重新裁切。</string>
+    <string name="err_pairing">配對失敗：%s</string>
+    <string name="err_permission">缺少必要的權限。</string>
+    <string name="err_no_card">請先新增卡片。</string>
+    <string name="err_not_configured">請先在設定中設定 API 端點。</string>
+    <string name="err_local_network">沒有存取區域網路的權限（%s）。</string>
+    <string name="err_no_html">回覆中沒有 HTML。</string>
+    <string name="err_truncated">回覆被截斷。請在設定中調高「最大輸出 token 數」。</string>
+    <string name="err_render_timeout">轉譯逾時。</string>
+    <string name="err_api">伺服器錯誤 %1$d：%2$s</string>
+    <string name="err_llm_timeout">伺服器回應逾時。</string>
+    <string name="err_cleartext">明文 HTTP 只允許傳送到區域網路位址（%s）。</string>
+    <string name="err_too_large">回應內容過大。</string>
+    <string name="err_endpoint">不支援此端點位址。</string>
+    <string name="err_network">網路錯誤：%s</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tpl_image_flat_name">平塗海報</string>
+    <string name="tpl_image_flat_body">{{input}}\n\n風格要求：平塗色塊的扁平插畫，高對比度，粗的深色輪廓，造型簡潔。只使用黑、白、紅、黃、藍、綠六種顏色。不要漸層、陰影、紋理和照片級細節，不要小字。直式構圖，主體置中並占據畫面大部分。</string>
+
+    <string name="tpl_html_layout_name">資訊卡片</string>
+    <string name="tpl_html_layout_body">請把下面的內容排版成一頁，用於 {{width}}×{{height}} px 的六色電子紙螢幕。\n\n內容：\n{{input}}\n\n要求：\n1. 只輸出一個完整的 HTML 檔案，放在一個 ```html 程式碼區塊中，不要輸出其他內容。\n2. 只用內嵌 CSS。不用 JavaScript、外部資源、圖片、網路字型、漸層、陰影和透明度。\n3. 只使用這些顏色：{{palette}}。以白底黑字為主，紅、黃、藍、綠用於強調。\n4. 內文字級不小於 18px，標題加粗加大。使用實線和色塊，不要細線。\n5. 全部內容必須在 {{width}}×{{height}} px 內放下，不能捲動，四周留約 16px 邊距。\n6. 除非內容另有要求，文字使用語言標籤 {{lang}} 對應的語言。\n目前時間：{{now}}</string>
+
+    <string name="tpl_html_schedule_name">今日行程</string>
+    <string name="tpl_html_schedule_body">請把下面的記錄整理成清楚的行程頁，用於 {{width}}×{{height}} px 的六色電子紙螢幕。\n\n記錄：\n{{input}}\n\n要求：\n1. 只輸出一個完整的 HTML 檔案，放在一個 ```html 程式碼區塊中，不要輸出其他內容。\n2. 頂部用大標題顯示日期，下面依時間順序列出行程。每項左側為加粗的時間，右側為事項；用紅色或黃色色塊突顯下一項行程。\n3. 只用內嵌 CSS。不用 JavaScript、外部資源、圖片、網路字型、漸層、陰影和透明度。\n4. 只使用這些顏色：{{palette}}。\n5. 內文字級不小於 18px。全部內容必須在 {{width}}×{{height}} px 內放下，必要時合併或縮短條目。\n6. 文字使用語言標籤 {{lang}} 對應的語言。\n目前時間：{{now}}</string>
+
+    <string name="tpl_html_image_summary_name">圖片摘要</string>
+    <string name="tpl_html_image_summary_body">請提煉並整理所附參考圖片中的關鍵資訊，排版成一頁清楚易讀的卡片，用於 {{width}}×{{height}} px 的六色電子紙螢幕。\n\n補充要求（選填）：\n{{input}}\n\n要求：\n1. 只輸出一個完整的 HTML 檔案，放在一個 ```html 程式碼區塊中，不要輸出其他內容。\n2. 從圖片中擷取主題標題、核心重點、關鍵數據、時間或待辦事項，以清楚層級整理（大標題 + 重點清單、鍵值條目或強調色塊）。如有提供補充要求請一併遵循。\n3. 只用內嵌 CSS。不用 JavaScript、外部資源、圖片、網路字型、漸層、陰影和透明度。\n4. 只使用這些顏色：{{palette}}。以白底黑字為主，紅、黃、藍、綠用於強調。\n5. 內文字級不小於 18px，標題加粗加大。使用實線和色塊，不要細線。\n6. 全部內容必須在 {{width}}×{{height}} px 內放下，不能捲動，四周留約 16px 邊距。\n7. 除非圖片內容或補充要求另有說明，文字使用語言標籤 {{lang}} 對應的語言。\n目前時間：{{now}}</string>
+</resources>
